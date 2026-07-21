@@ -19,16 +19,17 @@ The main engineering question is therefore not only **whether NIN exists**, but 
 
 ## Current verified baseline
 
-As of 2026-07-20:
+As of 2026-07-21:
 
-1. The **NIMC Act 2026** was signed on 2026-06-26. The Presidency describes it as strengthening NIN as the nationwide cornerstone of identity verification and authentication and accelerating database harmonisation and inter-agency collaboration.
-2. At the launch of the **NINAuth** mobile authentication application on 2025-10-30, the Presidency reported 126,717,316 enrolled individuals and approximately 1.3 million verification hits per day.
-3. The World Bank's Nigeria Digital Identification for Development project was approved with an IDA credit equivalent to USD 115 million. World Bank reporting indicates that enrolment grew from 36.9 million in 2020 to about 111.4 million by November 2024.
-4. The **BVN** remains the banking-sector biometric identifier. CBN rules require NIN and/or BVN according to account tier and require electronic retrieval of identity information from NIBSS BVN or NIMC NIN databases during onboarding.
-5. Nigerian passport workflows perform NIN verification and reuse NIMC-held personal data before biometric passport enrolment.
-6. Nigeria's health-insurance enrolment processes require NIN in several programmes.
-7. The **Nigeria Data Protection Act 2023** and the Nigeria Data Protection Commission provide the general personal-data protection and redress framework.
-8. The Nigeria ID4D programme continued identity-security procurements in 2026, including ID-CERT and Security Operations Centre capabilities.
+1. The official NIMC policy page exposes the **NIMC Act No. 23 of 2007** and a **2024 draft reform text**. The 2024 draft is legislative-development evidence, not enacted law.
+2. The Presidency announced that a **NIMC Act 2026** was signed on 2026-06-26 and described its policy direction. The final enacted or gazetted text has not yet been captured in this repository; therefore, the press release cannot be used for clause-level legal analysis.
+3. At the launch of the **NINAuth** mobile authentication application on 2025-10-30, the Presidency reported 126,717,316 enrolled individuals and approximately 1.3 million verification hits per day.
+4. The World Bank's Nigeria Digital Identification for Development project was approved with an IDA credit equivalent to USD 115 million. World Bank reporting indicates that enrolment grew from 36.9 million in 2020 to about 111.4 million by November 2024.
+5. The **BVN** remains the banking-sector biometric identifier. CBN rules require NIN and/or BVN according to account tier and require electronic retrieval of identity information from NIBSS BVN or NIMC NIN databases during onboarding.
+6. Nigerian passport workflows perform NIN verification and reuse NIMC-held personal data before biometric passport enrolment.
+7. Nigeria's health-insurance enrolment processes require NIN in several programmes.
+8. The **Nigeria Data Protection Act 2023** and the Nigeria Data Protection Commission provide the general personal-data protection and redress framework.
+9. The Nigeria ID4D programme continued identity-security procurements in 2026, including ID-CERT and Security Operations Centre capabilities.
 
 These statements are the initial evidence baseline, not a declaration that the ecosystem is fully harmonised, accurate, inclusive or operationally mature.
 
@@ -82,9 +83,10 @@ The repository distinguishes:
 
 The following must not yet be treated as established facts:
 
+- the final clause-level content and gazetted status of the NIMC Act 2026;
+- the degree to which the 2024 draft was retained, amended or removed in the final 2026 Act;
 - the exact production architecture and migration scope associated with MOSIP;
 - the current ABIS/AFIS and multimodal biometric vendor topology;
-- the complete text and operational implications of every provision of the NIMC Act 2026;
 - the exact mapping of biometric data replicated or referenced across NIMC, NIBSS, NCC, NIS, FRSC, INEC and other agencies;
 - current identity coverage, uniqueness, authentication success and exclusion metrics by state, sex, age, disability, displacement status and connectivity regime;
 - the effective citizen-correction and redress path across interconnected systems.
